@@ -12,22 +12,27 @@ A command-line interface (CLI) tool to statically analyze source code and output
    Description: A file can be input as an argument via a CLI.\
    Pre-Condition: AD2P package is installed.\
    Post-Condition:  The file is analyzed.
+
 2. The app shall take a directory as input.\
    Description: A directory can be input as an argument via a CLI.\
    Pre-Condition: AD2P package is installed.\
    Post-Condition:  The directory is recursively called and all internal files are analyzed, if valid.
+
 3. The app shall output any files that weren't processed.\
    Description: If given a directory and multiple files are being analyzed, any files that are not processed must be stated.\
    Pre-Condition: AD2P is run with an invalid file.\
    Post-Condition: Output contains a reference to the invalid file.
+
 4. The app shall output any vulnerabilities detected.\
    Description: When a file is analyzed, any and all vulnerabilities will be stated.\
    Pre-Condition: AD2P is run with a valid file.\
    Post-Condition:  Output is printed to the terminal or to a file if specified in args.
+
 5. The app shall output any dependency vulnerabilities detected.\
    Description: When a file is analyzed, any dependencies vulnerable will be stated.\
    Pre-Condition: AD2P is run with a valid file.\
    Post-Condition: Output is printed to the terminal or to a file if specified in args.
+
 6. The app shall perform a system check to determine if it's susceptible to the 2038 problem.\
    Description: C program run to check the current system time variable type.\
    Pre-Condition: AD2P package is installed.\
